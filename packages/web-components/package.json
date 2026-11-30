@@ -48,8 +48,8 @@
   },
   "devDependencies": {
     "@brikka-ui/test-utils": "workspace:*",
-    "@storybook/addon-docs": "^10.6.7",
-    "@storybook/web-components-vite": "^10.6.7"
+    "@storybook/addon-docs": "^10.6.9",
+    "@storybook/web-components-vite": "^10.6.9"
   },
   "scripts": {
     "build": "vite build && tsc -p tsconfig.build.json",
