@@ -11,6 +11,6 @@
   },
   "dependencies": {
     "@brikka-ui/tokens": "workspace:*",
-    "astro": "^7.4.13"
+    "astro": "^7.4.14"
   }
 }
